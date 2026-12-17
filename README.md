@@ -3,7 +3,7 @@
 Risk-adjusts outcomes and computes a composite value score per provider balancing cost, readmissions, and satisfaction. XGBoost + SHAP for stakeholder transparency.
 
 ## Overview
-This repository is a part of my AI-for-Health/Financing portfolio. It is a self-contained, runnable Python implementation using **simulated data** to demonstrate the approach end-to-end. Swap the synthetic data generator for your own dataset (real claims, enrollments, or budgets) to plug into a real deployment.
+This repository is a part of my AI for Health Financing portfolio. It is a self-contained, runnable Python implementation using **simulated data** to demonstrate the approach end-to-end. Swap the synthetic data generator for your own dataset (real claims, enrollments, or budgets) to plug into a real deployment.
 
 ## Getting started
 ```bash
